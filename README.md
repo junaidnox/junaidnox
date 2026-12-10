@@ -1,23 +1,36 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:31005A,100:39FF14&height=240&section=header&text=MUHAMMAD%20JUNAID&fontSize=48&fontColor=F8FAFC&animation=twinkling&fontAlignY=38&desc=CYBERSECURITY%20%2F%2F%20CLOUD%20DEFENSE&descSize=16&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:0B1E35,100:0891B2&height=240&section=header&text=MUHAMMAD%20JUNAID&fontSize=48&fontColor=E0F2FE&animation=twinkling&fontAlignY=38&desc=CYBER%20SECURITY%20%2F%2F%20AZURE%20CLOUD%20DEFENSE&descSize=16&descAlignY=60" />
 
-<img width="130" src="https://avatars.githubusercontent.com/u/242143626?v=4&size=260" alt="Muhammad Junaid's GitHub avatar" />
+<table align="center">
+<tr>
+<td>
+<img width="135" src="https://api.dicebear.com/11.x/lorelei/svg?seed=Junaid&backgroundColor=f1f5f9" alt="Illustrated avatar" />
+</td>
+<td align="left">
 
-# Muhammad Junaid
+### `PUBLIC SECURITY PORTFOLIO`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=800&color=39FF14&center=true&vCenter=true&width=650&lines=ICT+POLICE+INTERN;CTF+PLAYER;AZURE+CLOUD+SECURITY;IDENTITY+%26+ACCESS+MANAGEMENT" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=800&color=2563EB&center=false&vCenter=true&width=460&lines=ICT+POLICE+INTERN;CTF+PLAYER;AZURE+CLOUD+SECURITY;IDENTITY+%26+ACCESS+MANAGEMENT" />
 
 [LinkedIn](https://www.linkedin.com/in/junaidnox) ·
 [GitHub](https://github.com/junaidnox)
 
-![SC-900](https://img.shields.io/static/v1?label=MICROSOFT&message=SC-900%20CERTIFIED&color=39FF14&style=for-the-badge&labelColor=240046&logo=microsoft&logoColor=white)
-![ICT Police](https://img.shields.io/static/v1?label=ROLE&message=ICT%20POLICE%20INTERN&color=B026FF&style=for-the-badge&labelColor=240046)
-![CTF Player](https://img.shields.io/static/v1?label=CYBER&message=CTF%20PLAYER&color=39FF14&style=for-the-badge&labelColor=240046)
+</td>
+</tr>
+</table>
+
+![SC-900](https://img.shields.io/static/v1?label=MICROSOFT&message=SC-900%20CERTIFIED&color=0078D4&style=for-the-badge&logo=microsoft&logoColor=white)
+![ICT Police](https://img.shields.io/static/v1?label=ROLE&message=ICT%20POLICE%20INTERN&color=334155&style=for-the-badge)
+![CTF Player](https://img.shields.io/static/v1?label=PRACTICE&message=CTF%20PLAYER&color=7C3AED&style=for-the-badge)
 
 </div>
 
 ---
+
+<table>
+<tr>
+<td width="58%" valign="top">
 
 ## 01 / PROFILE
 
@@ -25,7 +38,21 @@ Cybersecurity student and **ICT Police Intern**, building skills in cloud securi
 
 I’m also a **CTF player**, using challenges to practice security problem-solving. I’m working toward a Cloud Security Engineer role.
 
-![PROFILE](https://img.shields.io/badge/FOCUS-AZURE%20%2F%20BLUE%20TEAM-39FF14?style=for-the-badge&labelColor=240046)
+</td>
+<td width="42%" valign="top">
+
+```text
+┌─ PORTFOLIO STATUS ─────────┐
+│  TRACK     Cloud Security  │
+│  IDENTITY  IAM             │
+│  PRACTICE  CTF / Blue Team │
+│  STATUS    Learning + Labs │
+└───────────────────────────┘
+```
+
+</td>
+</tr>
+</table>
 
 ## 02 / CREDENTIAL
 
@@ -34,43 +61,61 @@ I’m also a **CTF player**, using challenges to practice security problem-solvi
 **Exam:** SC-900  
 [View Microsoft certification details](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/)
 
-![SC-900](https://img.shields.io/badge/SC--900-CERTIFIED-B026FF?style=for-the-badge&labelColor=240046)
-
 ## 03 / SECURITY DOMAINS
 
-![CLOUD SECURITY](https://img.shields.io/badge/01-CLOUD%20SECURITY-39FF14?style=for-the-badge&labelColor=240046)
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
 
-Microsoft Azure · Cloud security fundamentals · Cloud hardening
+### ☁️ CLOUD
 
-![IDENTITY AND ACCESS](https://img.shields.io/badge/02-IDENTITY%20%26%20ACCESS-B026FF?style=for-the-badge&labelColor=240046)
+Microsoft Azure  
+Cloud security fundamentals  
+Cloud hardening
 
-Identity and Access Management · Authentication · Access control
+</td>
+<td width="33%" align="center" valign="top">
 
-![DEFENSIVE SECURITY](https://img.shields.io/badge/03-DEFENSIVE%20SECURITY-39FF14?style=for-the-badge&labelColor=240046)
+### 🔑 IDENTITY
 
-CTF challenges · Windows security analysis · Huawei security topics
+Identity and Access Management  
+Authentication and access control  
+Microsoft security fundamentals
 
-## 04 / FEATURED FIELD NOTE
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🛡️ DEFENSE
+
+CTF challenges  
+Windows security analysis  
+Huawei security topics
+
+</td>
+</tr>
+</table>
+
+## 04 / FIELD NOTE
 
 ### [Windows Registry Abuse Analysis](https://github.com/junaidnox/junaidnox/tree/main/windows-registry-abuse-analysis)
 
 A defensive study lab examining suspicious Windows script behavior, Registry permission changes, detection ideas, and hardening practices.
 
-![Windows](https://img.shields.io/badge/WINDOWS-DEFENSE-39FF14?style=flat-square&labelColor=240046)
-![PowerShell](https://img.shields.io/badge/POWERSHELL-ANALYSIS-B026FF?style=flat-square&labelColor=240046)
-![Detection](https://img.shields.io/badge/THREAT-DETECTION-39FF14?style=flat-square&labelColor=240046)
-![Hardening](https://img.shields.io/badge/SECURITY-HARDENING-B026FF?style=flat-square&labelColor=240046)
+![Windows Defense](https://img.shields.io/badge/WINDOWS-DEFENSE-1E293B?style=flat-square)
+![PowerShell](https://img.shields.io/badge/POWERSHELL-ANALYSIS-1D4ED8?style=flat-square)
+![Detection](https://img.shields.io/badge/THREAT-DETECTION-7C3AED?style=flat-square)
+![Hardening](https://img.shields.io/badge/SECURITY-HARDENING-0F766E?style=flat-square)
 
-## 05 / TOOLKIT
+## 05 / TOOLBOX
 
 <div align="center">
 
-![Azure](https://img.shields.io/badge/AZURE-39FF14?style=for-the-badge&logo=microsoftazure&logoColor=240046)
-![Sentinel](https://img.shields.io/badge/SENTINEL-B026FF?style=for-the-badge&logo=microsoft&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-39FF14?style=for-the-badge&labelColor=240046)
-![PowerShell](https://img.shields.io/badge/POWERSHELL-B026FF?style=for-the-badge&logo=powershell&logoColor=white)
-![IAM](https://img.shields.io/badge/IAM-39FF14?style=for-the-badge&labelColor=240046)
-![Huawei Security](https://img.shields.io/badge/HUAWEI_SECURITY-B026FF?style=for-the-badge&labelColor=240046)
+![Azure](https://img.shields.io/badge/AZURE-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Sentinel](https://img.shields.io/badge/SENTINEL-334155?style=for-the-badge&logo=microsoft&logoColor=white)
+![KQL](https://img.shields.io/badge/KQL-155E75?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/POWERSHELL-1D4ED8?style=for-the-badge&logo=powershell&logoColor=white)
+![IAM](https://img.shields.io/badge/IDENTITY%20%26%20ACCESS-IAM-7C3AED?style=for-the-badge)
+![Huawei Security](https://img.shields.io/badge/HUAWEI-SECURITY-334155?style=for-the-badge)
 
 </div>
 
@@ -87,19 +132,19 @@ A defensive study lab examining suspicious Windows script behavior, Registry per
 <tr>
 <td width="50%" align="center" valign="top">
 
-<img width="100%" src="https://github-stats-extended.vercel.app/api?username=junaidnox&show_icons=true&rank_icon=github&hide_border=true&bg_color=16002B&title_color=39FF14&icon_color=B026FF&text_color=F3E8FF" alt="GitHub statistics" />
+<img width="100%" src="https://github-stats-extended.vercel.app/api?username=junaidnox&show_icons=true&rank_icon=github&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" alt="GitHub statistics" />
 
 </td>
 <td width="50%" align="center" valign="top">
 
-<img width="100%" src="https://streak-stats.demolab.com?user=junaidnox&theme=dark&hide_border=true&background=16002B&ring=39FF14&fire=B026FF&currStreakLabel=39FF14" alt="Contribution streak" />
+<img width="100%" src="https://streak-stats.demolab.com?user=junaidnox&theme=dark&hide_border=true&background=0F172A&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" alt="Contribution streak" />
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
 
-<img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=junaidnox&layout=compact&hide_border=true&bg_color=16002B&title_color=39FF14&text_color=F3E8FF" alt="Most used languages" />
+<img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=junaidnox&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Most used languages" />
 
 </td>
 </tr>
@@ -107,7 +152,7 @@ A defensive study lab examining suspicious Windows script behavior, Registry per
 
 <div align="center">
 
-<img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=junaidnox&bg_color=16002B&color=F3E8FF&line=39FF14&point=B026FF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=junaidnox&bg_color=0F172A&color=CBD5E1&line=38BDF8&point=F97316&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -117,8 +162,10 @@ A defensive study lab examining suspicious Windows script behavior, Registry per
 
 ### `LEARN / PRACTICE / DEFEND`
 
-**Cybersecurity · Azure Cloud · Identity and Access Management**
+**Open to learning, building, and connecting in cybersecurity and cloud security.**
 
 [Connect on LinkedIn](https://www.linkedin.com/in/junaidnox)
+
+<sub>Illustrated avatar: <a href="https://www.dicebear.com/styles/lorelei/">DiceBear Lorelei</a> (CC0)</sub>
 
 </div>
