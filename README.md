@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=180&section=header&text=MUHAMMAD%20JUNAID&fontSize=44&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%2F%2F%20CLOUD%20DEFENSE&descSize=15&descAlignY=65" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:0B1E35,100:0891B2&height=240&section=header&text=MUHAMMAD%20JUNAID&fontSize=48&fontColor=E0F2FE&animation=twinkling&fontAlignY=38&desc=CYBER%20SECURITY%20%2F%2F%20AZURE%20CLOUD%20DEFENSE&descSize=16&descAlignY=60" />
 
 <table align="center">
 <tr>
@@ -132,7 +132,7 @@ A defensive study lab examining suspicious Windows script behavior, Registry per
 <tr>
 <td width="50%" align="center" valign="top">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=junaidnox&show_icons=true&rank_icon=github&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" alt="GitHub statistics" />
+<img width="100%" src="https://github-stats-extended.vercel.app/api?username=junaidnox&show_icons=true&rank_icon=github&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" alt="GitHub statistics" />
 
 </td>
 <td width="50%" align="center" valign="top">
@@ -144,7 +144,7 @@ A defensive study lab examining suspicious Windows script behavior, Registry per
 <tr>
 <td colspan="2" align="center">
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=junaidnox&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Most used languages" />
+<img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=junaidnox&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Most used languages" />
 
 </td>
 </tr>
@@ -152,7 +152,7 @@ A defensive study lab examining suspicious Windows script behavior, Registry per
 
 <div align="center">
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=junaidnox&bg_color=0F172A&color=CBD5E1&line=38BDF8&point=F97316&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=junaidnox&bg_color=0F172A&color=CBD5E1&line=38BDF8&point=F97316&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
