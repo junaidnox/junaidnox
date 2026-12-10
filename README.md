@@ -45,29 +45,10 @@
 Cyber Security student at **COMSATS University Islamabad** (BS, 2023 – 2027) and entry-level **SOC analyst** with two SOC internships.<br/>
 Goal: **Cloud Security Engineer**, with identity as my specialty.
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B1E35','primaryTextColor':'#E0F2FE','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','secondaryColor':'#0F172A','tertiaryColor':'#0F172A'}}}%%
-mindmap
-  root((Junaid))
-    Detect
-      Wazuh SIEM
-      Snort IDS
-      MITRE ATT&CK
-      Detection rules
-    Cloud and Identity
-      Azure
-      Entra ID
-      Conditional Access
-      Least privilege
-    Respond
-      IOC validation
-      Attack timelines
-      Incident reports
-    Practice
-      CTF
-      TryHackMe
-      Digital forensics
-```
+![Detect](https://img.shields.io/badge/DETECT-WAZUH%20%C2%B7%20SNORT%20%C2%B7%20ATT%26CK-0891B2?style=for-the-badge)
+![Cloud](https://img.shields.io/badge/CLOUD%20%26%20IDENTITY-AZURE%20%C2%B7%20ENTRA%20ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Respond](https://img.shields.io/badge/RESPOND-IOCs%20%C2%B7%20TIMELINES%20%C2%B7%20REPORTS-B91C1C?style=for-the-badge)
+![Practice](https://img.shields.io/badge/PRACTICE-CTF%20%C2%B7%20TRYHACKME%20%C2%B7%20FORENSICS-7C3AED?style=for-the-badge)
 
 </div>
 
@@ -109,15 +90,13 @@ mindmap
 
 <div align="center">
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B1E35','primaryTextColor':'#E0F2FE','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','secondaryColor':'#0F172A','tertiaryColor':'#0F172A'}}}%%
-timeline
-    title Journey
-    2023 : BS Cyber Security begins at COMSATS
-    2025 : SOC Intern at Safe City Islamabad Police
-    2026 : SOC Intern at NCCIA
-    2027 : Graduation expected
-```
+![2023](https://img.shields.io/badge/2023-BS%20CYBER%20SECURITY%20BEGINS-334155?style=for-the-badge)
+![arrow](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![2025](https://img.shields.io/badge/2025-SOC%20INTERN%20%C2%B7%20SAFE%20CITY-7C3AED?style=for-the-badge)
+![arrow](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![2026](https://img.shields.io/badge/2026-SOC%20INTERN%20%C2%B7%20NCCIA-0891B2?style=for-the-badge)
+![arrow](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![2027](https://img.shields.io/badge/2027-GRADUATION%20EXPECTED-22C55E?style=for-the-badge)
 
 </div>
 
@@ -126,19 +105,17 @@ timeline
 
 <div align="center">
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B1E35','primaryTextColor':'#E0F2FE','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','secondaryColor':'#0F172A','tertiaryColor':'#0F172A'}}}%%
-flowchart LR
-    A[Alert from Wazuh or Snort] --> B[Triage]
-    B --> C{True positive?}
-    C -- No --> D[Tune the rule]
-    D --> A
-    C -- Yes --> E[Validate IOCs]
-    E --> F[Correlate and build timeline]
-    F --> G[Escalate and report]
-    G --> H[Improve detections]
-    H --> A
-```
+![1](https://img.shields.io/badge/1-ALERT-EF4444?style=for-the-badge)
+![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![2](https://img.shields.io/badge/2-TRIAGE-F97316?style=for-the-badge)
+![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![3](https://img.shields.io/badge/3-VALIDATE%20IOCs-EAB308?style=for-the-badge)
+![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![4](https://img.shields.io/badge/4-CORRELATE-22C55E?style=for-the-badge)
+![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![5](https://img.shields.io/badge/5-ESCALATE%20%26%20REPORT-0891B2?style=for-the-badge)
+![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
+![6](https://img.shields.io/badge/6-TUNE%20DETECTIONS-7C3AED?style=for-the-badge)
 
 </div>
 
@@ -297,6 +274,28 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/junaidnox/junaidnox/output/github-snake.svg" />
   <img alt="Snake animation" src="https://raw.githubusercontent.com/junaidnox/junaidnox/output/github-snake.svg" />
 </picture>
+
+</div>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CYBER+DUEL" alt="CYBER DUEL" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+
+<div align="center">
+
+**Play against my firewall.** Exploit beats Patch, Patch beats Firewall, Firewall beats Exploit.<br/>
+Click a move, press **Submit new issue** (GitHub login required), and a bot plays the round and updates the scoreboard in about a minute.
+
+[![EXPLOIT](https://img.shields.io/badge/EXPLOIT-PLAY-B91C1C?style=for-the-badge)](https://github.com/junaidnox/junaidnox/issues/new?title=rps%7Cexploit&body=Just+press+%22Submit+new+issue%22+to+play.+Do+not+edit+the+title.)
+[![FIREWALL](https://img.shields.io/badge/FIREWALL-PLAY-0891B2?style=for-the-badge)](https://github.com/junaidnox/junaidnox/issues/new?title=rps%7Cfirewall&body=Just+press+%22Submit+new+issue%22+to+play.+Do+not+edit+the+title.)
+[![PATCH](https://img.shields.io/badge/PATCH-PLAY-22C55E?style=for-the-badge)](https://github.com/junaidnox/junaidnox/issues/new?title=rps%7Cpatch&body=Just+press+%22Submit+new+issue%22+to+play.+Do+not+edit+the+title.)
+
+<!--GAME_START-->
+![Visitors](https://img.shields.io/badge/VISITORS-0-22C55E?style=for-the-badge)
+![Computer](https://img.shields.io/badge/COMPUTER-0-EF4444?style=for-the-badge)
+![Draws](https://img.shields.io/badge/DRAWS-0-64748B?style=for-the-badge)
+
+No rounds played yet. Be the first.
+<!--GAME_END-->
 
 </div>
 
