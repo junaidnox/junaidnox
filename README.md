@@ -20,7 +20,7 @@
 [![Email](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junaidasgharkpt@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-BADGE-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/badge/t/6eacb0594b3426bf697345daf9fdbd0c63bff17a9efd9e98118a3f8112d6c6c634c95ef9849329dea0c178473aea49eb/embed?theme=dark)
 
-![System Status](https://img.shields.io/badge/SYSTEM-ONLINE-22D3EE?style=for-the-badge&logo= aktivit&logoColor=white) ![Mode](https://img.shields.io/badge/DEFENSE-MODE-7C3AED?style=for-the-badge)
+![System Status](https://img.shields.io/badge/SYSTEM-ONLINE-22D3EE?style=for-the-badge) ![Mode](https://img.shields.io/badge/DEFENSE-MODE-7C3AED?style=for-the-badge)
 
 ![SC-900](https://img.shields.io/badge/MICROSOFT-SC--900%20CERTIFIED-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![ISO 27001](https://img.shields.io/badge/ISO%2FIEC-27001%3A2022%20ASSOCIATE-0F766E?style=for-the-badge)
@@ -38,7 +38,7 @@
 
 <div align="center">
 
-<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:0891B2&height=140&section=header&text=DETECT&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=Wazuh%20%C2%B7%20Snort%20%C2%B7%20MITRE%20ATT%26CK&descSize=14&descAlignY=64&descAlign=50" />
+<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0891B2&height=140&section=header&text=DETECT&fontSize=30&fontColor=E0F2FE" />
 <img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:0078D4&height=140&section=header&text=SECURE%20THE%20CLOUD&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=Azure%20%C2%B7%20Entra%20ID%20%C2%B7%20Least%20Privilege&descSize=14&descAlignY=64&descAlign=50" />
 <img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:7C3AED&height=140&section=header&text=PRACTICE&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=CTF%20%C2%B7%20TryHackMe%20%C2%B7%20Forensics&descSize=14&descAlignY=64&descAlign=50" />
 
