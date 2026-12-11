@@ -5,9 +5,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0B1E35,100:0891B2&height=300&section=header&text=MUHAMMAD%20JUNAID&fontSize=62&fontColor=E0F2FE&fontAlignY=38&animation=fadeIn&stroke=22D3EE&strokeWidth=2&desc=CYBER%20SECURITY%20%2F%2F%20AZURE%20CLOUD%20%2F%2F%20IAM%20%2F%2F%20SOC&descSize=18&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0B1E35,100:0891B2&height=300&section=header&text=MUHAMMAD%20JUNAID&fontSize=62&fontColor=E0F2FE&fontAlignY=38&animation=fadeIn&stroke=22D3EE&strokeWidth=2&desc=CYBER%20SECURITY%20%E2%80%A2%20AZURE%20CLOUD%20%E2%80%A2%20IAM%20%E2%80%A2%20SOC&descSize=18&descAlignY=60" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=760&height=45&lines=SOC+Intern+%40+NCCIA;Wazuh+%C2%B7+Snort+%C2%B7+MISP+%C2%B7+MITRE+ATT%26CK;Azure+%C2%B7+Entra+ID+%C2%B7+Conditional+Access;CTF+Player+%C2%B7+Team+Methamphetamine;Learn+%2F+Practice+%2F+Defend" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=760&height=45&lines=SOC+Intern+%40+NCCIA;Wazuh+%C2%B7+Snort+%C2%B7+MISP+%C2%B7+MITRE+ATT%26CK;Azure+%C2%B7+Entra+ID+%C2%B7+Conditional+Access;CTF+Player+%C2%B7+Team+Methamphetamine;Learn+%C2%B7+Practice+%C2%B7+Defend" alt="Typing animation" />
 
 <br/>
 
@@ -19,6 +19,8 @@
 [![GitHub](https://img.shields.io/badge/GITHUB-junaidnox-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/junaidnox)
 [![Email](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junaidasgharkpt@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-BADGE-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/badge/t/6eacb0594b3426bf697345daf9fdbd0c63bff17a9efd9e98118a3f8112d6c6c634c95ef9849329dea0c178473aea49eb/embed?theme=dark)
+
+![System Status](https://img.shields.io/badge/SYSTEM-ONLINE-22D3EE?style=for-the-badge&logo= aktivit&logoColor=white) ![Mode](https://img.shields.io/badge/DEFENSE-MODE-7C3AED?style=for-the-badge)
 
 ![SC-900](https://img.shields.io/badge/MICROSOFT-SC--900%20CERTIFIED-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![ISO 27001](https://img.shields.io/badge/ISO%2FIEC-27001%3A2022%20ASSOCIATE-0F766E?style=for-the-badge)
