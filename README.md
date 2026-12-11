@@ -34,28 +34,24 @@
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=PROFILE" alt="PROFILE" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
-<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0891B2&height=140&section=header&text=DETECT&fontSize=30&fontColor=E0F2FE" />
-<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:0078D4&height=140&section=header&text=SECURE%20THE%20CLOUD&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=Azure%20%C2%B7%20Entra%20ID%20%C2%B7%20Least%20Privilege&descSize=14&descAlignY=64&descAlign=50" />
-<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:7C3AED&height=140&section=header&text=PRACTICE&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=CTF%20%C2%B7%20TryHackMe%20%C2%B7%20Forensics&descSize=14&descAlignY=64&descAlign=50" />
+**SIGNAL INTELLIGENCE**　`DETECT` ━━━ **CLOUD DEFENSE**　`IDENTITY` ━━━ **HANDS-ON**　`INVESTIGATE`
 
+Cyber Security student at **COMSATS University Islamabad** (BS, 2023–2027) and entry-level **SOC analyst** with two SOC internships.
+
+**North Star**　Cloud Security Engineering · Identity & Access Management
+
+<sub>DETECTION</sub> Wazuh · Snort · MITRE ATT&CK　　<sub>IDENTITY</sub> Azure · Entra ID
 <br/>
-
-Cyber Security student at **COMSATS University Islamabad** (BS, 2023 – 2027) and entry-level **SOC analyst** with two SOC internships.<br/>
-Goal: **Cloud Security Engineer**, with identity as my specialty.
-
-![Detect](https://img.shields.io/badge/DETECT-WAZUH%20%C2%B7%20SNORT%20%C2%B7%20ATT%26CK-0891B2?style=for-the-badge)
-![Cloud](https://img.shields.io/badge/CLOUD%20%26%20IDENTITY-AZURE%20%C2%B7%20ENTRA%20ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Respond](https://img.shields.io/badge/RESPOND-IOCs%20%C2%B7%20TIMELINES%20%C2%B7%20REPORTS-B91C1C?style=for-the-badge)
-![Practice](https://img.shields.io/badge/PRACTICE-CTF%20%C2%B7%20TRYHACKME%20%C2%B7%20FORENSICS-7C3AED?style=for-the-badge)
+<sub>RESPONSE</sub> IOC validation · Timelines · Reporting　　<sub>LABS</sub> CTF · TryHackMe · Forensics
 
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=EXPERIENCE" alt="EXPERIENCE" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
@@ -64,31 +60,36 @@ Goal: **Cloud Security Engineer**, with identity as my specialty.
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-**National Cyber Crime Investigation Agency (NCCIA)**, Islamabad
+`01 / NCCIA`　━━━━━━━━━━━━　`02 / SAFE CITY`
 
-- Monitored Wazuh SIEM and Snort IDS alerts: reconnaissance, SSH brute-force, privilege escalation, FIM events, malware
-- Tier-1 triage and escalation; IOC validation with VirusTotal, AbuseIPDB, AlienVault OTX
-- Reconstructed multi-stage attacks; produced timelines, root cause analyses, executive reports
-- Built and tuned custom Wazuh and Snort rules; reduced false positives
-- Linux baseline assessments, SOC playbooks, SIEM use cases
+</div>
 
-</td>
-<td width="50%" valign="top">
+### ◉ National Cyber Crime Investigation Agency (NCCIA) · Islamabad
+<sub>SOC INTERN · Jul–Aug 2026</sub>
 
-**Safe City Islamabad Police**, Islamabad
+- Monitored Wazuh SIEM and Snort IDS alerts: reconnaissance, SSH brute-force, privilege escalation, FIM events, and malware.
+- Performed Tier-1 triage and escalation; validated IOCs with VirusTotal, AbuseIPDB, and AlienVault OTX.
+- Reconstructed multi-stage attacks and produced timelines, root-cause analyses, and executive reports.
+- Built and tuned Wazuh and Snort rules, reducing false positives.
+- Conducted Linux baseline assessments and developed SOC playbooks and SIEM use cases.
 
-- Queried events and tracked alerts in Wazuh SIEM
-- Alert triage, log correlation, escalation per SOC procedures
-- MISP threat-intel feeds and IOC correlation
-- IOC-based threat hunting exercises
+---
 
-</td>
-</tr>
-</table>
+### ◉ Safe City Islamabad Police · Islamabad
+<sub>SOC INTERN · Jul–Sep 2025</sub>
+
+- Queried events and tracked alerts in Wazuh SIEM.
+- Triaged alerts, correlated logs, and escalated according to SOC procedures.
+- Worked with MISP threat-intelligence feeds and IOC correlation.
+- Practiced IOC-based threat hunting.
+
+<div align="center">
+
+`2023`  Cyber Security begins　→　`2025`  Safe City　→　`2026`  NCCIA　→　`2027`  Graduation expected
+
+</div>
 
 <div align="center">
 
@@ -103,81 +104,54 @@ Goal: **Cloud Security Engineer**, with identity as my specialty.
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=SOC+WORKFLOW" alt="SOC WORKFLOW" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
-![1](https://img.shields.io/badge/1-ALERT-EF4444?style=for-the-badge)
-![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![2](https://img.shields.io/badge/2-TRIAGE-F97316?style=for-the-badge)
-![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![3](https://img.shields.io/badge/3-VALIDATE%20IOCs-EAB308?style=for-the-badge)
-![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![4](https://img.shields.io/badge/4-CORRELATE-22C55E?style=for-the-badge)
-![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![5](https://img.shields.io/badge/5-ESCALATE%20%26%20REPORT-0891B2?style=for-the-badge)
-![a](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![6](https://img.shields.io/badge/6-TUNE%20DETECTIONS-7C3AED?style=for-the-badge)
+<span>◉ **01 ALERT**</span>　⟶　**02 TRIAGE**　⟶　**03 VALIDATE**　⟶　**04 CORRELATE**
+<br/><br/>
+**05 ESCALATE & REPORT**　⟶　**06 TUNE DETECTIONS**
+
+<sub>Observe → Enrich → Investigate → Contain / Escalate → Improve</sub>
 
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=TECH+ARSENAL" alt="TECH ARSENAL" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
 ### ◈ CLOUD & IDENTITY
+<img src="https://skillicons.dev/icons?i=azure,aws,docker,windows&theme=dark" alt="Azure, AWS, Docker, Windows" />
+<br/>
+Microsoft Entra ID · Conditional Access · Defender for Cloud · Active Directory · IAM · Least Privilege
 
-<p align="left"><img src="https://skillicons.dev/icons?i=azure,aws,docker,windows&theme=dark" /></p>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-**Microsoft Entra ID** · Conditional Access  
-Defender for Cloud · Active Directory  
-IAM · Least Privilege
+### ◈ BLUE TEAM & THREAT INTELLIGENCE
+Wazuh　/　Snort IDS　/　Microsoft Sentinel　/　Defender for Endpoint
+<br/>
+MISP　/　VirusTotal　/　AbuseIPDB　/　AlienVault OTX　/　KQL
 
-</td>
-<td width="50%" valign="top">
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-### ◈ BLUE TEAM & THREAT INTEL
+### ◈ DIGITAL FORENSICS & SECURITY TESTING
+Autopsy　/　FTK Imager　/　Wireshark　/　Nmap　/　Burp Suite　/　Metasploit　/　Kali Linux
 
-Wazuh · Snort IDS · Microsoft Sentinel  
-Defender for Endpoint · MISP  
-VirusTotal · AbuseIPDB · AlienVault OTX  
-KQL
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ FORENSICS & SECURITY TESTING
-
-Autopsy · FTK Imager · Wireshark  
-Nmap · Burp Suite · Metasploit · Kali Linux
-
-</td>
-<td width="50%" valign="top">
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ### ◈ LANGUAGES & SYSTEMS
+<img src="https://skillicons.dev/icons?i=py,bash,powershell,sqlite,linux,ubuntu,git,github,vscode&theme=dark" alt="Python, Bash, PowerShell, SQLite, Linux, Ubuntu, Git, GitHub, VS Code" />
 
-<img src="https://skillicons.dev/icons?i=py,bash,powershell,sqlite,linux,ubuntu,git,github,vscode&theme=dark" />
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ### ◈ GOVERNANCE & COMPLIANCE
+ISO/IEC 27001　·　GDPR　·　HIPAA
 
-ISO/IEC 27001 · GDPR · HIPAA
-
-</td>
-</tr>
-</table>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=SKILL+RADAR" alt="SKILL RADAR" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
@@ -188,7 +162,7 @@ ISO/IEC 27001 · GDPR · HIPAA
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=FEATURED+WORK" alt="FEATURED WORK" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <table>
 <tr>
@@ -216,7 +190,7 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 </table>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CTF+AND+COMMUNITY" alt="CTF AND COMMUNITY" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
@@ -232,7 +206,7 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CERTIFICATIONS" alt="CERTIFICATIONS" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
@@ -246,7 +220,7 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=GITHUB+TELEMETRY" alt="GITHUB TELEMETRY" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
@@ -263,7 +237,7 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CYBER+DUEL" alt="CYBER DUEL" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
@@ -285,7 +259,7 @@ No rounds played yet. Be the first.
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CURRENT+OPERATIONS" alt="CURRENT OPERATIONS" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
+<hr/>
 
 <div align="center">
 
