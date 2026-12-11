@@ -7,7 +7,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0B1E35,100:0891B2&height=300&section=header&text=MUHAMMAD%20JUNAID&fontSize=62&fontColor=E0F2FE&fontAlignY=38&animation=fadeIn&stroke=22D3EE&strokeWidth=2&desc=CYBER%20SECURITY%20%E2%80%A2%20AZURE%20CLOUD%20%E2%80%A2%20IAM%20%E2%80%A2%20SOC&descSize=18&descAlignY=60" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=760&height=45&lines=SOC+Intern+%40+NCCIA;Wazuh+%C2%B7+Snort+%C2%B7+MISP+%C2%B7+MITRE+ATT%26CK;Azure+%C2%B7+Entra+ID+%C2%B7+Conditional+Access;CTF+Player+%C2%B7+Team+Methamphetamine;Learn+%C2%B7+Practice+%C2%B7+Defend" alt="Typing animation" />
+## Typing animation
 
 <br/>
 
@@ -33,8 +33,8 @@
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=PROFILE" alt="PROFILE" />
-<hr/>
+## PROFILE
+
 
 <div align="center">
 
@@ -50,8 +50,8 @@ Cyber Security student at **COMSATS University Islamabad** (BS, 2023–2027) and
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=EXPERIENCE" alt="EXPERIENCE" />
-<hr/>
+## EXPERIENCE
+
 
 <div align="center">
 
@@ -103,8 +103,8 @@ Cyber Security student at **COMSATS University Islamabad** (BS, 2023–2027) and
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=SOC+WORKFLOW" alt="SOC WORKFLOW" />
-<hr/>
+## SOC WORKFLOW
+
 
 <div align="center">
 
@@ -116,8 +116,8 @@ Cyber Security student at **COMSATS University Islamabad** (BS, 2023–2027) and
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=TECH+ARSENAL" alt="TECH ARSENAL" />
-<hr/>
+## TECH ARSENAL
+
 
 <div align="center">
 
@@ -150,8 +150,8 @@ ISO/IEC 27001　·　GDPR　·　HIPAA
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=SKILL+RADAR" alt="SKILL RADAR" />
-<hr/>
+## SKILL RADAR
+
 
 <div align="center">
 
@@ -161,8 +161,8 @@ ISO/IEC 27001　·　GDPR　·　HIPAA
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=FEATURED+WORK" alt="FEATURED WORK" />
-<hr/>
+## FEATURED WORK
+
 
 <table>
 <tr>
@@ -189,8 +189,8 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 </tr>
 </table>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CTF+AND+COMMUNITY" alt="CTF AND COMMUNITY" />
-<hr/>
+## CTF AND COMMUNITY
+
 
 <div align="center">
 
@@ -205,8 +205,8 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CERTIFICATIONS" alt="CERTIFICATIONS" />
-<hr/>
+## CERTIFICATIONS
+
 
 <div align="center">
 
@@ -219,8 +219,8 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=GITHUB+TELEMETRY" alt="GITHUB TELEMETRY" />
-<hr/>
+## GITHUB TELEMETRY
+
 
 <div align="center">
 
@@ -236,8 +236,8 @@ Python tool that parses Chrome and Firefox artifacts to support digital investig
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CYBER+DUEL" alt="CYBER DUEL" />
-<hr/>
+## CYBER DUEL
+
 
 <div align="center">
 
@@ -258,8 +258,8 @@ No rounds played yet. Be the first.
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=CURRENT+OPERATIONS" alt="CURRENT OPERATIONS" />
-<hr/>
+## CURRENT OPERATIONS
+
 
 <div align="center">
 
