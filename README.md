@@ -124,50 +124,57 @@ Goal: **Cloud Security Engineer**, with identity as my specialty.
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=TECH+ARSENAL" alt="TECH ARSENAL" />
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Cloud and Identity**
+### ◈ CLOUD & IDENTITY
 
-<img src="https://skillicons.dev/icons?i=azure,aws,docker,windows&theme=dark" /><br/>
-![Entra ID](https://img.shields.io/badge/MICROSOFT%20ENTRA%20ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Conditional Access](https://img.shields.io/badge/CONDITIONAL%20ACCESS-0F766E?style=for-the-badge)
-![Defender for Cloud](https://img.shields.io/badge/DEFENDER%20FOR%20CLOUD-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Active Directory](https://img.shields.io/badge/ACTIVE%20DIRECTORY-334155?style=for-the-badge)
-![IAM](https://img.shields.io/badge/IAM%20%2F%20LEAST%20PRIVILEGE-7C3AED?style=for-the-badge)
+<p align="left"><img src="https://skillicons.dev/icons?i=azure,aws,docker,windows&theme=dark" /></p>
 
-**Blue Team**
+**Microsoft Entra ID** · Conditional Access  
+Defender for Cloud · Active Directory  
+IAM · Least Privilege
 
-![Wazuh](https://img.shields.io/badge/WAZUH-005571?style=for-the-badge)
-![Snort](https://img.shields.io/badge/SNORT%20IDS-EF4444?style=for-the-badge)
-![Sentinel](https://img.shields.io/badge/MS%20SENTINEL-334155?style=for-the-badge&logo=microsoft&logoColor=white)
-![Defender](https://img.shields.io/badge/DEFENDER%20FOR%20ENDPOINT-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![MISP](https://img.shields.io/badge/MISP-1E3A8A?style=for-the-badge)
-![VirusTotal](https://img.shields.io/badge/VIRUSTOTAL-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
-![AbuseIPDB](https://img.shields.io/badge/ABUSEIPDB-B91C1C?style=for-the-badge)
-![OTX](https://img.shields.io/badge/ALIENVAULT%20OTX-0891B2?style=for-the-badge)
-![KQL](https://img.shields.io/badge/KQL-155E75?style=for-the-badge)
+</td>
+<td width="50%" valign="top">
 
-**Forensics and Offense (labs and coursework)**
+### ◈ BLUE TEAM & THREAT INTEL
 
-![Autopsy](https://img.shields.io/badge/AUTOPSY-0F172A?style=for-the-badge)
-![FTK](https://img.shields.io/badge/FTK%20IMAGER-475569?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/WIRESHARK-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/NMAP-4682B4?style=for-the-badge)
-![Burp](https://img.shields.io/badge/BURP%20SUITE-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/METASPLOIT-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Kali](https://img.shields.io/badge/KALI%20LINUX-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+Wazuh · Snort IDS · Microsoft Sentinel  
+Defender for Endpoint · MISP  
+VirusTotal · AbuseIPDB · AlienVault OTX  
+KQL
 
-**Languages and Systems**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ FORENSICS & SECURITY TESTING
+
+Autopsy · FTK Imager · Wireshark  
+Nmap · Burp Suite · Metasploit · Kali Linux
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ LANGUAGES & SYSTEMS
 
 <img src="https://skillicons.dev/icons?i=py,bash,powershell,sqlite,linux,ubuntu,git,github,vscode&theme=dark" />
 
-**Governance**
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-![ISO 27001](https://img.shields.io/badge/ISO%2FIEC%2027001-0F766E?style=for-the-badge)
-![GDPR](https://img.shields.io/badge/GDPR-1D4ED8?style=for-the-badge)
-![HIPAA](https://img.shields.io/badge/HIPAA-7C3AED?style=for-the-badge)
+### ◈ GOVERNANCE & COMPLIANCE
 
-</div>
+ISO/IEC 27001 · GDPR · HIPAA
+
+</td>
+</tr>
+</table>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1800&pause=600000&repeat=false&color=22D3EE&vCenter=true&width=700&height=46&lines=SKILL+RADAR" alt="SKILL RADAR" />
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,60:0891B2,100:020617&height=3&section=header" />
