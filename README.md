@@ -8,13 +8,16 @@ I study cybersecurity at COMSATS University Islamabad. During two SOC internship
 
 ## Cloud security investigations
 
-Each project runs locally with Python and synthetic records. The repositories include tests and explain which conclusions the evidence supports.
+[Watch the 21-second Entra walkthrough](https://github.com/junaidnox/entra-signin-review/blob/main/demo.mp4) · [Explore Conditional Access](https://github.com/junaidnox/entra-signin-review/tree/main/conditional-access)
+
+These labs use synthetic records, static manifests and a mocked AWS provider. Each README links to reproducible local tests and scan results.
 
 | Investigation | What the lab demonstrates | Latest commit |
 | --- | --- | --- |
 | [AWS IAM change review](https://github.com/junaidnox/aws-iam-change-review) | Reconstruct a CloudTrail timeline from four records. Identify the denied request and collapse a duplicate. | [![AWS update](https://img.shields.io/github/last-commit/junaidnox/aws-iam-change-review/main?label=AWS&color=0f766e)](https://github.com/junaidnox/aws-iam-change-review/commits/main/) |
 | [Microsoft Entra sign-in review](https://github.com/junaidnox/entra-signin-review) | Distinguish an app-specific retry sequence from an unrelated successful sign-in. Includes a Sentinel KQL query for live validation. | [![Entra update](https://img.shields.io/github/last-commit/junaidnox/entra-signin-review/main?label=Entra&color=0369a1)](https://github.com/junaidnox/entra-signin-review/commits/main/) |
 | [Cloud storage guardrails](https://github.com/junaidnox/cloud-storage-guardrails) | Compare anonymous access controls for AWS S3, Azure Blob and Huawei Cloud OBS. Distinguish an absent control from missing evidence. | [![Storage update](https://img.shields.io/github/last-commit/junaidnox/cloud-storage-guardrails/main?label=Storage&color=475569)](https://github.com/junaidnox/cloud-storage-guardrails/commits/main/) |
+| [Cloud network labs](https://github.com/junaidnox/cloud-network-labs) | Test an orders database boundary using AWS Terraform, a Huawei VPC model and Kubernetes NetworkPolicy. | [![Network update](https://img.shields.io/github/last-commit/junaidnox/cloud-network-labs/main?label=Network&color=6d28d9)](https://github.com/junaidnox/cloud-network-labs/commits/main/) |
 
 **Try a case.** Two applications record a successful sign-in for the same user. Which success follows three failures for that particular app? [Check the five events](https://github.com/junaidnox/entra-signin-review/blob/main/sample.json) and [compare your decision with the replay](https://github.com/junaidnox/entra-signin-review/blob/main/expected.json).
 
