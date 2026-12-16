@@ -1,284 +1,48 @@
-<!-- ============================================================
-  MUHAMMAD JUNAID - GitHub Profile README
-  Repo must be named exactly: junaidnox/junaidnox  (public)
-============================================================ -->
+# Muhammad Junaid
 
-<div align="center">
+**Multicloud security · Identity and access management · Detection engineering**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0B1E35,100:0891B2&height=300&section=header&text=MUHAMMAD%20JUNAID&fontSize=62&fontColor=E0F2FE&fontAlignY=38&animation=fadeIn&stroke=22D3EE&strokeWidth=2&desc=CYBER%20SECURITY%20%E2%80%A2%20AZURE%20CLOUD%20%E2%80%A2%20IAM%20%E2%80%A2%20SOC&descSize=18&descAlignY=60" />
+I’m a BS Cybersecurity student at COMSATS University Islamabad, graduating in 2027. Two SOC internships taught me to ask what evidence supports an alert. I use the same approach in cloud security labs, checking how access policies behave and what a deployment pipeline can prove about a release.
 
-## Typing animation
+[LinkedIn](https://www.linkedin.com/in/junaidnox) · [Email](mailto:junaidasgharkpt@gmail.com) · [Explore my cloud security project](https://github.com/junaidnox/cloud-storage-guardrails)
 
-<br/>
+## Featured project
 
-<img width="170" src="https://api.dicebear.com/9.x/avataaars/svg?seed=Junaid&backgroundType=gradientLinear&backgroundColor=0b1e35,0891b2&radius=50&clothing=hoodie&clothesColor=1e293b&accessories=prescription02&accessoriesProbability=100&top=shortFlat&hairColor=2c1b18&facialHairProbability=0" alt="Junaid avatar" />
+### [Cloud storage guardrails](https://github.com/junaidnox/cloud-storage-guardrails)
 
-<br/><br/>
+**Python / AWS S3 / Azure Blob Storage / Google Cloud Storage**
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-junaidnox-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junaidnox)
-[![GitHub](https://img.shields.io/badge/GITHUB-junaidnox-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/junaidnox)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junaidasgharkpt@gmail.com)
-[![TryHackMe](https://img.shields.io/badge/TRYHACKME-BADGE-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/badge/t/6eacb0594b3426bf697345daf9fdbd0c63bff17a9efd9e98118a3f8112d6c6c634c95ef9849329dea0c178473aea49eb/embed?theme=dark)
+A storage bucket inherits its organization’s policy. Can we close the access review? My offline checker flags that case for review until the effective policy is available. The sample below shows how the same security objective leads to different checks across clouds.
 
-![System Status](https://img.shields.io/badge/SYSTEM-ONLINE-22D3EE?style=for-the-badge) ![Mode](https://img.shields.io/badge/DEFENSE-MODE-7C3AED?style=for-the-badge)
+| Synthetic example | Decision | Evidence |
+| --- | --- | --- |
+| AWS S3 | **Gap** | One of four bucket-level public access controls is disabled. |
+| Azure Blob | **Pass** | The account explicitly disables anonymous blob access. |
+| Google Cloud Storage | **Review** | The bucket inherits its policy from a parent resource. |
 
-![SC-900](https://img.shields.io/badge/MICROSOFT-SC--900%20CERTIFIED-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![ISO 27001](https://img.shields.io/badge/ISO%2FIEC-27001%3A2022%20ASSOCIATE-0F766E?style=for-the-badge)
-![CEH](https://img.shields.io/badge/CEH-eHunar-B91C1C?style=for-the-badge)
-![Cisco](https://img.shields.io/badge/CISCO-ETHICAL%20HACKER-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+[Run the example](https://github.com/junaidnox/cloud-storage-guardrails#try-the-review) · [Read the Python checks](https://github.com/junaidnox/cloud-storage-guardrails/blob/main/audit.py) · [Inspect the tests](https://github.com/junaidnox/cloud-storage-guardrails/blob/main/test_audit.py)
 
-![Profile Views](https://komarev.com/ghpvc/?username=junaidnox&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/junaidnox?style=for-the-badge&logo=github&color=0B1E35&labelColor=334155)
-![Location](https://img.shields.io/badge/ISLAMABAD-PAKISTAN-01411C?style=for-the-badge)
+## More hands-on work
 
-</div>
+- **[Windows Registry investigation](https://github.com/junaidnox/junaidnox/tree/main/windows-registry-abuse-analysis)** — Analysis of suspicious script behavior and Registry permission changes, with detection ideas and hardening guidance.
+- **[Jenkins delivery pipeline](https://github.com/junaidnox/jenkins-lab11/blob/main/Jenkinsfile)** — A Node.js application moves through checkout, build, packaging, staging, testing and deployment.
+- **Retail DevSecOps lab, in progress** — I’m using the AWS Containers Retail Sample to study release controls and Kubernetes recovery. The first milestone verifies the Compose configuration for 11 services and limits published ports to the local storefront.
 
-## PROFILE
+## Security operations experience
 
+**National Cyber Crime Investigation Agency, Islamabad**  
+SOC Intern, July–August 2026
 
-<div align="center">
+Triaged Wazuh and Snort alerts, validated indicators against threat intelligence sources and reconstructed incident timelines. Tuned detection rules and documented investigation procedures.
 
-**SIGNAL INTELLIGENCE**　`DETECT` ━━━ **CLOUD DEFENSE**　`IDENTITY` ━━━ **HANDS-ON**　`INVESTIGATE`
+**Safe City Islamabad Police**  
+SOC Intern, July–September 2025
 
-Cyber Security student at **COMSATS University Islamabad** (BS, 2023–2027) and entry-level **SOC analyst** with two SOC internships.
+Correlated Wazuh events with MISP indicators, investigated alerts and escalated findings through the SOC workflow.
 
-**North Star**　Cloud Security Engineering · Identity & Access Management
+## Education and training
 
-<sub>DETECTION</sub> Wazuh · Snort · MITRE ATT&CK　　<sub>IDENTITY</sub> Azure · Entra ID
-<br/>
-<sub>RESPONSE</sub> IOC validation · Timelines · Reporting　　<sub>LABS</sub> CTF · TryHackMe · Forensics
+**COMSATS University Islamabad** — BS Cybersecurity, 2023–2027  
+Microsoft SC-900 · ISO/IEC 27001:2022 Information Security Associate · Cisco Networking Academy Ethical Hacker
 
-</div>
-
-## EXPERIENCE
-
-
-<div align="center">
-
-<img width="49%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:0891B2&height=140&section=header&text=SOC%20INTERN&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=NCCIA%20%C2%B7%20Jul%20-%20Aug%202026&descSize=14&descAlignY=64&descAlign=50" />
-<img width="49%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:7C3AED&height=140&section=header&text=SOC%20INTERN&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=Safe%20City%20Islamabad%20Police%20%C2%B7%20Jul%20-%20Sep%202025&descSize=14&descAlignY=64&descAlign=50" />
-
-</div>
-
-<div align="center">
-
-`01 / NCCIA`　━━━━━━━━━━━━　`02 / SAFE CITY`
-
-</div>
-
-### ◉ National Cyber Crime Investigation Agency (NCCIA) · Islamabad
-<sub>SOC INTERN · Jul–Aug 2026</sub>
-
-- Monitored Wazuh SIEM and Snort IDS alerts: reconnaissance, SSH brute-force, privilege escalation, FIM events, and malware.
-- Performed Tier-1 triage and escalation; validated IOCs with VirusTotal, AbuseIPDB, and AlienVault OTX.
-- Reconstructed multi-stage attacks and produced timelines, root-cause analyses, and executive reports.
-- Built and tuned Wazuh and Snort rules, reducing false positives.
-- Conducted Linux baseline assessments and developed SOC playbooks and SIEM use cases.
-
----
-
-### ◉ Safe City Islamabad Police · Islamabad
-<sub>SOC INTERN · Jul–Sep 2025</sub>
-
-- Queried events and tracked alerts in Wazuh SIEM.
-- Triaged alerts, correlated logs, and escalated according to SOC procedures.
-- Worked with MISP threat-intelligence feeds and IOC correlation.
-- Practiced IOC-based threat hunting.
-
-<div align="center">
-
-`2023`  Cyber Security begins　→　`2025`  Safe City　→　`2026`  NCCIA　→　`2027`  Graduation expected
-
-</div>
-
-<div align="center">
-
-![2023](https://img.shields.io/badge/2023-BS%20CYBER%20SECURITY%20BEGINS-334155?style=for-the-badge)
-![arrow](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![2025](https://img.shields.io/badge/2025-SOC%20INTERN%20%C2%B7%20SAFE%20CITY-7C3AED?style=for-the-badge)
-![arrow](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![2026](https://img.shields.io/badge/2026-SOC%20INTERN%20%C2%B7%20NCCIA-0891B2?style=for-the-badge)
-![arrow](https://img.shields.io/badge/-%E2%86%92-0B1E35?style=for-the-badge)
-![2027](https://img.shields.io/badge/2027-GRADUATION%20EXPECTED-22C55E?style=for-the-badge)
-
-</div>
-
-## SOC WORKFLOW
-
-
-<div align="center">
-
-<span>◉ **01 ALERT**</span>　⟶　**02 TRIAGE**　⟶　**03 VALIDATE**　⟶　**04 CORRELATE**
-<br/><br/>
-**05 ESCALATE & REPORT**　⟶　**06 TUNE DETECTIONS**
-
-<sub>Observe → Enrich → Investigate → Contain / Escalate → Improve</sub>
-
-</div>
-
-## TECH ARSENAL
-
-
-<div align="center">
-
-### ◈ CLOUD & IDENTITY
-<img src="https://skillicons.dev/icons?i=azure,aws,docker,windows&theme=dark" alt="Azure, AWS, Docker, Windows" />
-<br/>
-Microsoft Entra ID · Conditional Access · Defender for Cloud · Active Directory · IAM · Least Privilege
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-### ◈ BLUE TEAM & THREAT INTELLIGENCE
-Wazuh　/　Snort IDS　/　Microsoft Sentinel　/　Defender for Endpoint
-<br/>
-MISP　/　VirusTotal　/　AbuseIPDB　/　AlienVault OTX　/　KQL
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-### ◈ DIGITAL FORENSICS & SECURITY TESTING
-Autopsy　/　FTK Imager　/　Wireshark　/　Nmap　/　Burp Suite　/　Metasploit　/　Kali Linux
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-### ◈ LANGUAGES & SYSTEMS
-<img src="https://skillicons.dev/icons?i=py,bash,powershell,sqlite,linux,ubuntu,git,github,vscode&theme=dark" alt="Python, Bash, PowerShell, SQLite, Linux, Ubuntu, Git, GitHub, VS Code" />
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-### ◈ GOVERNANCE & COMPLIANCE
-ISO/IEC 27001　·　GDPR　·　HIPAA
-
-</div>
-
-## SKILL RADAR
-
-
-<div align="center">
-
-<img width="520" src="https://quickchart.io/chart?bkg=%230F172A&w=560&h=400&c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%27SOC%20Triage%27%2C%27Incident%20Response%27%2C%27Identity%20%26%20IAM%27%2C%27Cloud%20Security%27%2C%27Detection%20Eng%27%2C%27Forensics%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B75%2C70%2C70%2C60%2C65%2C60%5D%2CbackgroundColor%3A%27rgba%2834%2C211%2C238%2C0.35%29%27%2CborderColor%3A%27%2322D3EE%27%2CborderWidth%3A3%2CpointBackgroundColor%3A%27%23F97316%27%2CpointRadius%3A5%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Cscale%3A%7Bticks%3A%7Bdisplay%3Afalse%2Cmin%3A0%2Cmax%3A100%2CstepSize%3A20%7D%2CgridLines%3A%7Bcolor%3A%27%23334155%27%7D%2CangleLines%3A%7Bcolor%3A%27%23334155%27%7D%2CpointLabels%3A%7BfontColor%3A%27%23E2E8F0%27%2CfontSize%3A15%7D%7D%7D%7D" alt="Skill radar chart" />
-
-<sub>Self-assessed. Edit the six numbers in the image URL to match how you honestly rate yourself.</sub>
-
-</div>
-
-## FEATURED WORK
-
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Windows Registry Abuse Analysis](https://github.com/junaidnox/junaidnox/tree/main/windows-registry-abuse-analysis)
-Defensive lab on suspicious Windows script behavior, Registry permission changes, detection ideas, and hardening.
-
-![Windows](https://img.shields.io/badge/WINDOWS-DEFENSE-1E293B?style=flat-square&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/POWERSHELL-ANALYSIS-1D4ED8?style=flat-square&logo=powershell&logoColor=white)
-![Hardening](https://img.shields.io/badge/SECURITY-HARDENING-0F766E?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### Web Browser Forensics Tool
-Python tool that parses Chrome and Firefox artifacts to support digital investigations and evidence collection.
-
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
-![Chrome](https://img.shields.io/badge/CHROME-ARTIFACTS-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![Firefox](https://img.shields.io/badge/FIREFOX-ARTIFACTS-FF7139?style=flat-square&logo=firefox&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-## CTF AND COMMUNITY
-
-
-<div align="center">
-
-<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:7C3AED&height=140&section=header&text=CTF%20PLAYER&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=Team%20Methamphetamine&descSize=14&descAlignY=64&descAlign=50" />
-<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:0891B2&height=140&section=header&text=CYBER%20HACKTIVATORS&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=Media%20Head%20and%20Outreach%20%C2%B7%20COMSATS&descSize=14&descAlignY=64&descAlign=50" />
-<img width="32%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1E35,100:B91C1C&height=140&section=header&text=TRYHACKME&fontSize=30&fontColor=E0F2FE&fontAlignY=40&desc=Sentinel%20%C2%B7%20Defender%20%C2%B7%20PowerShell%20labs&descSize=14&descAlignY=64&descAlign=50" />
-
-<br/>
-
-[![Open my TryHackMe badge](https://img.shields.io/badge/OPEN%20MY%20TRYHACKME%20BADGE-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/badge/t/6eacb0594b3426bf697345daf9fdbd0c63bff17a9efd9e98118a3f8112d6c6c634c95ef9849329dea0c178473aea49eb/embed?theme=dark)
-![CTF Organizer](https://img.shields.io/badge/CTF-ORGANIZER-7C3AED?style=for-the-badge&logo=flag&logoColor=white)
-
-</div>
-
-## CERTIFICATIONS
-
-
-<div align="center">
-
-![SC-900](https://img.shields.io/badge/SC--900-SECURITY%2C%20COMPLIANCE%20%26%20IDENTITY%20FUNDAMENTALS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![ISO 27001](https://img.shields.io/badge/ISO%2FIEC%2027001%3A2022-INFORMATION%20SECURITY%20ASSOCIATE-0F766E?style=for-the-badge)
-![CEH](https://img.shields.io/badge/CERTIFIED%20ETHICAL%20HACKING-eHunar%20%2F%20Hunarmand%20Punjab-B91C1C?style=for-the-badge)
-![Cisco Ethical Hacker](https://img.shields.io/badge/ETHICAL%20HACKER-CISCO%20NETWORKING%20ACADEMY-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![Cisco Intro](https://img.shields.io/badge/INTRO%20TO%20CYBER%20SECURITY-CISCO-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![Mastercard](https://img.shields.io/badge/CYBERSECURITY%20VIRTUAL%20SIMULATION-MASTERCARD-EB001B?style=for-the-badge&logo=mastercard&logoColor=white)
-
-</div>
-
-## GITHUB TELEMETRY
-
-
-<div align="center">
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=junaidnox&show_icons=true&rank_icon=github&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" alt="GitHub statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=junaidnox&theme=dark&hide_border=true&background=0F172A&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" alt="Contribution streak" />
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=junaidnox&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Most used languages" />
-<img width="49%" src="https://github-profile-trophy.vercel.app/?username=junaidnox&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=4" alt="Trophies" />
-
-<br/>
-
-<img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=junaidnox&bg_color=0F172A&color=CBD5E1&line=38BDF8&point=F97316&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-
-</div>
-
-## CYBER DUEL
-
-
-<div align="center">
-
-**Play against my firewall.** Exploit beats Patch, Patch beats Firewall, Firewall beats Exploit.<br/>
-Click a move, press **Submit new issue** (GitHub login required), and a bot plays the round and updates the scoreboard in about a minute.
-
-[![EXPLOIT](https://img.shields.io/badge/EXPLOIT-PLAY-B91C1C?style=for-the-badge)](https://github.com/junaidnox/junaidnox/issues/new?title=rps%7Cexploit&body=Just+press+%22Submit+new+issue%22+to+play.+Do+not+edit+the+title.)
-[![FIREWALL](https://img.shields.io/badge/FIREWALL-PLAY-0891B2?style=for-the-badge)](https://github.com/junaidnox/junaidnox/issues/new?title=rps%7Cfirewall&body=Just+press+%22Submit+new+issue%22+to+play.+Do+not+edit+the+title.)
-[![PATCH](https://img.shields.io/badge/PATCH-PLAY-22C55E?style=for-the-badge)](https://github.com/junaidnox/junaidnox/issues/new?title=rps%7Cpatch&body=Just+press+%22Submit+new+issue%22+to+play.+Do+not+edit+the+title.)
-
-<!--GAME_START-->
-![Visitors](https://img.shields.io/badge/VISITORS-0-22C55E?style=for-the-badge)
-![Computer](https://img.shields.io/badge/COMPUTER-0-EF4444?style=for-the-badge)
-![Draws](https://img.shields.io/badge/DRAWS-0-64748B?style=for-the-badge)
-
-No rounds played yet. Be the first.
-<!--GAME_END-->
-
-</div>
-
-## CURRENT OPERATIONS
-
-
-<div align="center">
-
-![Building](https://img.shields.io/badge/BUILDING-AZURE%20%26%20ENTRA%20ID%20DEPTH-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Writing](https://img.shields.io/badge/WRITING-WAZUH%20%26%20SNORT%20DETECTION%20RULES-005571?style=for-the-badge)
-![Playing](https://img.shields.io/badge/PLAYING-CTFs%20%26%20WRITING%20WALKTHROUGHS-7C3AED?style=for-the-badge)
-![Preparing](https://img.shields.io/badge/PREPARING-NEXT%20MICROSOFT%20SECURITY%20CERT-0F766E?style=for-the-badge&logo=microsoft&logoColor=white)
-![Open](https://img.shields.io/badge/OPEN%20TO-SOC%20%2F%20CLOUD%20SECURITY%20ROLES-22C55E?style=for-the-badge)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=15&duration=3500&pause=1200&color=94A3B8&center=true&vCenter=true&width=700&lines=Detect+%E2%86%92+Investigate+%E2%86%92+Contain+%E2%86%92+Improve;Security+is+a+process%2C+not+a+product" />
-
-<br/><br/>
-
-[![Connect](https://img.shields.io/badge/LET'S%20CONNECT-ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junaidnox)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:0B1E35,100:020617&height=160&section=footer&text=LEARN%20%2F%20PRACTICE%20%2F%20DEFEND&fontSize=26&fontColor=E0F2FE&fontAlignY=65" />
-
-<sub>Avatar: <a href="https://www.dicebear.com">DiceBear</a></sub>
-
-</div>
+I’m open to cloud security, DevSecOps and security operations opportunities. [Connect on LinkedIn](https://www.linkedin.com/in/junaidnox).
