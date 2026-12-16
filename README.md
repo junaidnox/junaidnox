@@ -1,27 +1,22 @@
 # Muhammad Junaid
 
-**Multicloud security · Identity and access management · Detection engineering**
+**Cloud security · Identity and access management · Detection engineering**
 
-I’m a BS Cybersecurity student at COMSATS University Islamabad, graduating in 2027. Two SOC internships taught me to ask what evidence supports an alert. I use the same approach in cloud security labs, checking how access policies behave and what a deployment pipeline can prove about a release.
+I study cybersecurity at COMSATS University Islamabad. During two SOC internships, I learned to reconstruct incidents from incomplete evidence. My cloud labs apply that approach to AWS, Microsoft Azure and Huawei Cloud.
 
-[LinkedIn](https://www.linkedin.com/in/junaidnox) · [Email](mailto:junaidasgharkpt@gmail.com) · [Explore my cloud security project](https://github.com/junaidnox/cloud-storage-guardrails)
+[LinkedIn](https://www.linkedin.com/in/junaidnox) · [Email](mailto:junaidasgharkpt@gmail.com)
 
-## Featured project
+## Cloud security investigations
 
-### [Cloud storage guardrails](https://github.com/junaidnox/cloud-storage-guardrails)
+Each project runs locally with Python and synthetic records. The repositories include tests and explain which conclusions the evidence supports.
 
-**Python / AWS S3 / Azure Blob Storage / Google Cloud Storage / Huawei Cloud OBS**
-
-A storage bucket inherits its organization’s policy. Can we close the access review? My offline checker flags that case for review until the effective policy is available. The sample below shows how the same security objective leads to different checks across clouds.
-
-| Synthetic example | Decision | Evidence |
+| Investigation | What the lab demonstrates | Latest commit |
 | --- | --- | --- |
-| AWS S3 | **Gap** | One of four bucket-level public access controls is disabled. |
-| Azure Blob | **Pass** | The account explicitly disables anonymous blob access. |
-| Google Cloud Storage | **Review** | The bucket inherits its policy from a parent resource. |
-| Huawei Cloud OBS | **Gap** | The bucket blocks new public ACLs but does not ignore existing public grants. |
+| [AWS IAM change review](https://github.com/junaidnox/aws-iam-change-review) | Reconstruct a CloudTrail timeline from four records. Identify the denied request and collapse a duplicate. | [![AWS update](https://img.shields.io/github/last-commit/junaidnox/aws-iam-change-review/main?label=AWS&color=0f766e)](https://github.com/junaidnox/aws-iam-change-review/commits/main/) |
+| [Microsoft Entra sign-in review](https://github.com/junaidnox/entra-signin-review) | Distinguish an app-specific retry sequence from an unrelated successful sign-in. Includes a Sentinel KQL query for live validation. | [![Entra update](https://img.shields.io/github/last-commit/junaidnox/entra-signin-review/main?label=Entra&color=0369a1)](https://github.com/junaidnox/entra-signin-review/commits/main/) |
+| [Cloud storage guardrails](https://github.com/junaidnox/cloud-storage-guardrails) | Compare anonymous access controls for AWS S3, Azure Blob and Huawei Cloud OBS. Distinguish an absent control from missing evidence. | [![Storage update](https://img.shields.io/github/last-commit/junaidnox/cloud-storage-guardrails/main?label=Storage&color=475569)](https://github.com/junaidnox/cloud-storage-guardrails/commits/main/) |
 
-[Run the example](https://github.com/junaidnox/cloud-storage-guardrails#try-the-review) · [Read the Python checks](https://github.com/junaidnox/cloud-storage-guardrails/blob/main/audit.py) · [Inspect the tests](https://github.com/junaidnox/cloud-storage-guardrails/blob/main/test_audit.py)
+**Try a case.** Two applications record a successful sign-in for the same user. Which success follows three failures for that particular app? [Check the five events](https://github.com/junaidnox/entra-signin-review/blob/main/sample.json) and [compare your decision with the replay](https://github.com/junaidnox/entra-signin-review/blob/main/expected.json).
 
 ## More hands-on work
 
