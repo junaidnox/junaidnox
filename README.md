@@ -6,6 +6,12 @@ I study cybersecurity at COMSATS University Islamabad. During two SOC internship
 
 [LinkedIn](https://www.linkedin.com/in/junaidnox) · [Email](mailto:junaidasgharkpt@gmail.com)
 
+## Project highlights
+
+- **[SOC Shift Lab](https://github.com/junaidnox/soc-shift-lab)** — Two hosts appeared in logs for the same flagged IP. I correlated synthetic Wazuh alerts, MISP indicators and AWS network logs to distinguish a blocked attempt from an accepted flow. [Read the four-ticket handover](https://github.com/junaidnox/soc-shift-lab/blob/main/HANDOVER.md).
+- **[TrustIssues](https://github.com/junaidnox/trust-issues)** — I tested a Jenkins deployment on Minikube. Locust recorded 68,520 requests across three trials with zero failures. The voting service scaled from one ready replica to three and back to one. [See the measurements](https://github.com/junaidnox/trust-issues/blob/main/docs/lab-evidence.md).
+- **[Microsoft Entra identity lifecycle](https://github.com/junaidnox/entra-identity-lifecycle-lab)** (in progress) — I verified group membership for a disabled test user. App assignment and sign-in checks are pending.
+
 ## Cloud security investigations
 
 [Watch the 21-second Entra walkthrough](https://github.com/junaidnox/entra-signin-review/blob/main/demo.mp4) · [Explore Conditional Access](https://github.com/junaidnox/entra-signin-review/tree/main/conditional-access)
@@ -41,15 +47,16 @@ Correlated Wazuh events with MISP indicators, investigated alerts and escalated 
 
 ## Competition and leadership
 
+- **Huawei ICT Competition 2026–27.** I qualified for Pakistan’s National Round in the Networking Track.
 - **First place, Capital Youth Expo CTF 2026.** Our team solved 17 of 20 challenges and earned 5,650 points. [Team recap](https://www.linkedin.com/feed/update/urn:li:activity:7534317033937833984/)
 - **Media Head, Cyber Hacktivators Club.** I helped organize the CUI Tech Fest Fall 2026 CTF. More than 40 teams entered and 25 advanced to the on-site final. [Event recap](https://www.linkedin.com/feed/update/urn:li:activity:7527988023830089728/)
 
 ## Education and training
 
 **COMSATS University Islamabad** — BS Cybersecurity, 2023–2027  
-[Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)](https://www.linkedin.com/feed/update/urn:li:activity:7487512740853383168/) · ISO/IEC 27001:2022 Information Security Associate · Cisco Networking Academy Ethical Hacker
+[Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)](https://www.linkedin.com/feed/update/urn:li:activity:7487512740853383168/) · Huawei HCIA-Security · ISO/IEC 27001:2022 Information Security Associate · Cisco Networking Academy Ethical Hacker
 
-**Huawei HCIA studies in progress** — Security, Cloud Service, Cloud Computing and Datacom.
+**Huawei HCIA studies in progress** — Cloud Service, Cloud Computing and Datacom.
 
 My current interests include Microsoft Entra ID, Conditional Access and how network and storage policies interact across clouds.
 
